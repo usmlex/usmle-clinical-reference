@@ -1,0 +1,28 @@
+{
+  "name": "@usmlex/usmle-clinical-reference",
+  "version": "1.0.0",
+  "description": "Zero-dependency USMLE biostatistics, acid-base, renal & electrolyte calculators, NBME normal laboratory reference ranges, and Step 3 CCS rapid checklists by USMLEX, Inc.",
+  "type": "module",
+  "main": "./src/calculators.mjs",
+  "scripts": {
+    "test": "node --test test/calculators.test.mjs"
+  },
+  "keywords": [
+    "usmle",
+    "medical-education",
+    "biostatistics",
+    "clinical-calculators",
+    "lab-values",
+    "step-1",
+    "step-2-ck",
+    "step-3-ccs",
+    "nbme-shelf"
+  ],
+  "homepage": "https://usmlex.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/usmlex/usmle-clinical-reference.git"
+  },
+  "author": "USMLEX, Inc. <support@usmlex.com> (https://usmlex.com)",
+  "license": "MIT"
+}
